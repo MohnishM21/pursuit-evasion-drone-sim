@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pursuit"
+version = "0.1.0"
+description = "Multi-agent pursuit-evasion with a fast evader: an exact escape certificate tested against classical and self-play reinforcement learning strategies"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["torch>=2.2", "numpy>=1.24", "matplotlib>=3.7", "pillow>=10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pyflakes>=3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
