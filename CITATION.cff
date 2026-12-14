@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Pursuit-Evasion With a Faster Evader: an Escape Certificate Against Self-Play"
+authors:
+  - family-names: Murugan
+    given-names: Mohnish
+    affiliation: "Indian Institute of Technology Madras"
+abstract: "Slower drones vs one faster drone: a proven escape condition checked in 24,576 simulated games, then PPO self-play to see what learning finds beyond it"
+repository-code: "https://github.com/MohnishM21/pursuit-evasion-drone-sim"
+license: MIT
+keywords:
+  - differential-games
+  - drones
+  - multi-agent-reinforcement-learning
+  - ppo
+  - pursuit-evasion
+  - pytorch
+  - self-play
